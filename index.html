@@ -4,69 +4,47 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>💘 AI Love Future</title>
-<script src="https://pl29547593.effectivecpmnetwork.com/33/c0/af/33c0af0f713f7a9139aec0d5730d7dc7.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <style>
 * { margin:0; padding:0; box-sizing:border-box; }
 body { font-family:'Segoe UI',sans-serif; color:#fff; min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:20px 20px 80px; overflow-x:hidden; background:#0a0010; }
-
 .float-bg { position:fixed; top:0; left:0; width:100%; height:100%; z-index:0; pointer-events:none; overflow:hidden; }
 .float-item { position:absolute; opacity:0; animation:floatUp linear infinite; user-select:none; }
 @keyframes floatUp { 0%{transform:translateY(110vh) rotate(0deg);opacity:0} 10%{opacity:0.2} 90%{opacity:0.2} 100%{transform:translateY(-10vh) rotate(360deg);opacity:0} }
 .overlay { position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5); z-index:1; pointer-events:none; }
-
 .content { position:relative; z-index:2; width:100%; display:flex; flex-direction:column; align-items:center; gap:16px; }
-
 .container { background:rgba(20,10,30,0.95); border-radius:16px; padding:28px; max-width:500px; width:100%; border:1px solid rgba(233,30,140,0.3); backdrop-filter:blur(6px); }
-
 h1 { font-size:26px; text-align:center; margin-bottom:6px; }
 .subtitle { text-align:center; color:#aaa; font-size:13px; margin-bottom:24px; }
-
 label { display:block; font-size:13px; color:#ccc; margin-bottom:5px; }
 input, select { width:100%; background:#1a0a25; border:1px solid #444; border-radius:8px; padding:12px; color:#fff; font-size:14px; margin-bottom:14px; outline:none; transition:border-color 0.2s; }
 input:focus, select:focus { border-color:#e91e8c; }
 select option { background:#1a0a25; }
-
 .submit-btn { width:100%; padding:14px; background:linear-gradient(135deg,#e91e8c,#c2185b); border:none; border-radius:8px; color:#fff; font-size:15px; font-weight:700; cursor:pointer; transition:all 0.2s; box-shadow:0 4px 20px rgba(233,30,140,0.4); }
-.submit-btn:hover:not(:disabled) { transform:translateY(-2px); box-shadow:0 6px 25px rgba(233,30,140,0.5); }
-.submit-btn:disabled { background:#555; cursor:not-allowed; transform:none; box-shadow:none; }
-
+.submit-btn:hover { transform:translateY(-2px); box-shadow:0 6px 25px rgba(233,30,140,0.5); }
 .loading { text-align:center; padding:24px; display:none; }
 .loading-emoji { font-size:40px; animation:spin 0.8s linear infinite; display:block; }
 @keyframes spin { to{transform:rotate(360deg)} }
 .loading p { color:#aaa; font-size:13px; margin-top:10px; }
-
 .result { margin-top:18px; background:#1a0a20; border-radius:12px; padding:20px; border-left:4px solid #e91e8c; display:none; }
 .result-emoji { font-size:40px; text-align:center; margin-bottom:12px; }
-
 .love-score-big { text-align:center; font-size:52px; font-weight:900; color:#ff6bb5; margin:8px 0 4px; line-height:1; }
 .love-score-label { text-align:center; font-size:11px; color:rgba(255,255,255,0.4); letter-spacing:2px; text-transform:uppercase; margin-bottom:14px; }
-
 .meter-wrap { margin-bottom:18px; }
 .meter-label { display:flex; justify-content:space-between; font-size:12px; color:#aaa; margin-bottom:6px; }
 .meter-bar { height:12px; background:#2a1a35; border-radius:6px; overflow:hidden; }
 .meter-fill { height:100%; border-radius:6px; background:linear-gradient(90deg,#e91e8c,#ff6bb5); width:0%; transition:width 2s ease; }
-
 .result p { line-height:1.9; font-size:14px; white-space:pre-wrap; color:#f0d0e8; }
-
 .action-btns { display:flex; gap:8px; margin-top:14px; flex-wrap:wrap; }
 .action-btn { padding:8px 14px; background:transparent; border:1px solid #555; border-radius:6px; color:#aaa; cursor:pointer; font-size:12px; transition:all 0.2s; }
 .action-btn:hover { border-color:#e91e8c; color:#e91e8c; }
-
-/* VIP SHARE CARD */
-#love-card {
-  position:relative; overflow:hidden; border-radius:20px; padding:0;
-  background:linear-gradient(145deg,#0a0015,#150020,#1a0028);
-  border:2px solid rgba(233,30,140,0.7);
-  box-shadow:0 0 40px rgba(233,30,140,0.4), inset 0 1px 0 rgba(255,100,200,0.15);
-  display:none; max-width:500px; width:100%;
-}
-#love-card::before { content:''; position:absolute; top:-50%; left:-50%; width:200%; height:200%; background:conic-gradient(from 0deg,transparent,rgba(233,30,140,0.06),transparent,rgba(255,100,200,0.07),transparent); animation:rotateBg 10s linear infinite; z-index:0; }
+#love-card { position:relative; overflow:hidden; border-radius:20px; padding:0; background:linear-gradient(145deg,#0a0015,#150020,#1a0028); border:2px solid rgba(233,30,140,0.7); box-shadow:0 0 40px rgba(233,30,140,0.4); display:none; max-width:500px; width:100%; }
+#love-card::before { content:''; position:absolute; top:-50%; left:-50%; width:200%; height:200%; background:conic-gradient(from 0deg,transparent,rgba(233,30,140,0.06),transparent); animation:rotateBg 10s linear infinite; z-index:0; }
 @keyframes rotateBg { to{transform:rotate(360deg)} }
 #love-card .card-inner { position:relative; z-index:1; padding:28px 24px; }
 .lc-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:16px; }
 .lc-badge { background:#e91e8c; padding:5px 16px; border-radius:20px; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; }
-.lc-logo { font-size:12px; color:rgba(255,255,255,0.3); letter-spacing:1px; }
+.lc-logo { font-size:12px; color:rgba(255,255,255,0.3); }
 .lc-hearts { text-align:center; font-size:48px; margin-bottom:8px; }
 .lc-names { font-size:22px; font-weight:800; text-align:center; color:#ff6bb5; margin-bottom:10px; }
 .lc-score { font-size:52px; font-weight:900; color:#ff6bb5; text-align:center; line-height:1; }
@@ -75,115 +53,93 @@ select option { background:#1a0a25; }
 .lc-mini-fill { height:100%; background:linear-gradient(90deg,#e91e8c,#ff6bb5); border-radius:4px; transition:width 2s ease; }
 .lc-divider { height:1px; background:linear-gradient(90deg,transparent,rgba(233,30,140,0.5),transparent); margin-bottom:16px; }
 .lc-text { font-size:13px; line-height:1.8; color:#e8d0f0; text-align:center; font-style:italic; padding:0 8px; }
-.lc-footer { display:flex; justify-content:space-between; align-items:center; margin-top:20px; padding-top:14px; border-top:1px solid rgba(255,255,255,0.06); font-size:11px; color:rgba(255,255,255,0.3); }
+.lc-footer { display:flex; justify-content:space-between; margin-top:20px; padding-top:14px; border-top:1px solid rgba(255,255,255,0.06); font-size:11px; color:rgba(255,255,255,0.3); }
 .download-btn { width:100%; margin-top:12px; padding:12px; background:linear-gradient(135deg,#e91e8c,#c2185b); border:none; border-radius:8px; color:#fff; font-size:14px; font-weight:700; cursor:pointer; }
-
-/* HEARTS ANIMATION */
 .heart-pop { position:fixed; pointer-events:none; z-index:999; font-size:24px; animation:heartFly 1.5s ease-out forwards; }
 @keyframes heartFly { 0%{transform:translateY(0) scale(1);opacity:1} 100%{transform:translateY(-200px) scale(0.5);opacity:0} }
-
-.ad-banner { width:100%; max-width:500px; text-align:center; }
+.ad-banner { width:100%; max-width:500px; text-align:center; min-height:60px; }
 </style>
 </head>
 <body>
-
 <div class="float-bg" id="floatBg"></div>
 <div class="overlay"></div>
-
 <div class="content">
 
-  
-    <h1>💘 AI Love Future</h1>
-    <p class="subtitle">Apna aur crush ka naam daalo — AI tumhara love future batayega!</p>
+<div class="ad-banner" id="ad-top"></div>
 
-    <label>Tumhara Naam</label>
-    <input type="text" id="name1" placeholder="Apna naam likho...">
-
-    <label>Crush / Partner ka Naam</label>
-    <input type="text" id="name2" placeholder="Unka naam likho...">
-
-    <label>Tumhara Zodiac Sign</label>
-    <select id="zodiac">
-      <option value="aries">♈ Aries (21 Mar – 19 Apr)</option>
-      <option value="taurus">♉ Taurus (20 Apr – 20 May)</option>
-      <option value="gemini">♊ Gemini (21 May – 20 Jun)</option>
-      <option value="cancer">♋ Cancer (21 Jun – 22 Jul)</option>
-      <option value="leo">♌ Leo (23 Jul – 22 Aug)</option>
-      <option value="virgo">♍ Virgo (23 Aug – 22 Sep)</option>
-      <option value="libra">♎ Libra (23 Sep – 22 Oct)</option>
-      <option value="scorpio">♏ Scorpio (23 Oct – 21 Nov)</option>
-      <option value="sagittarius">♐ Sagittarius (22 Nov – 21 Dec)</option>
-      <option value="capricorn">♑ Capricorn (22 Dec – 19 Jan)</option>
-      <option value="aquarius">♒ Aquarius (20 Jan – 18 Feb)</option>
-      <option value="pisces">♓ Pisces (19 Feb – 20 Mar)</option>
-    </select>
-
-    <label>Tumhara Rishta</label>
-    <select id="status">
-      <option value="crush">💭 Crush hai abhi</option>
-      <option value="dating">💑 Hum dating kar rahe hain</option>
-      <option value="friends">👫 Sirf dost hain</option>
-      <option value="complicated">😅 Complicated hai</option>
-    </select>
-
-    <button class="submit-btn" onclick="generateLove()" id="btn">💘 Mera Love Future Batao!</button>
-
-    <div class="loading" id="loading">
-      <span class="loading-emoji">🔮</span>
-      <p>Stars check ho rahe hain... 💫</p>
+<div class="container">
+  <h1>💘 AI Love Future</h1>
+  <p class="subtitle">Apna aur crush ka naam daalo — AI tumhara love future batayega!</p>
+  <label>Tumhara Naam</label>
+  <input type="text" id="name1" placeholder="Apna naam likho...">
+  <label>Crush / Partner ka Naam</label>
+  <input type="text" id="name2" placeholder="Unka naam likho...">
+  <label>Tumhara Zodiac Sign</label>
+  <select id="zodiac">
+    <option value="aries">♈ Aries</option>
+    <option value="taurus">♉ Taurus</option>
+    <option value="gemini">♊ Gemini</option>
+    <option value="cancer">♋ Cancer</option>
+    <option value="leo">♌ Leo</option>
+    <option value="virgo">♍ Virgo</option>
+    <option value="libra">♎ Libra</option>
+    <option value="scorpio">♏ Scorpio</option>
+    <option value="sagittarius">♐ Sagittarius</option>
+    <option value="capricorn">♑ Capricorn</option>
+    <option value="aquarius">♒ Aquarius</option>
+    <option value="pisces">♓ Pisces</option>
+  </select>
+  <label>Tumhara Rishta</label>
+  <select id="status">
+    <option value="crush">💭 Crush hai abhi</option>
+    <option value="dating">💑 Hum dating kar rahe hain</option>
+    <option value="friends">👫 Sirf dost hain</option>
+    <option value="complicated">😅 Complicated hai</option>
+  </select>
+  <button class="submit-btn" onclick="generateLove()" id="btn">💘 Mera Love Future Batao!</button>
+  <div class="loading" id="loading">
+    <span class="loading-emoji">🔮</span>
+    <p>Stars check ho rahe hain... 💫</p>
+  </div>
+  <div class="result" id="result">
+    <div class="result-emoji" id="r-emoji"></div>
+    <div class="love-score-big" id="r-score"></div>
+    <div class="love-score-label">LOVE MATCH SCORE</div>
+    <div class="meter-wrap">
+      <div class="meter-label"><span>💔 0%</span><span>100% 💘</span></div>
+      <div class="meter-bar"><div class="meter-fill" id="r-meter"></div></div>
     </div>
-
-    <div class="result" id="result">
-      <div class="result-emoji" id="r-emoji"></div>
-      <div class="love-score-big" id="r-score"></div>
-      <div class="love-score-label">LOVE MATCH SCORE</div>
-      <div class="meter-wrap">
-        <div class="meter-label"><span>💔 0%</span><span>100% 💘</span></div>
-        <div class="meter-bar"><div class="meter-fill" id="r-meter"></div></div>
-      </div>
-      <p id="r-text"></p>
-      <div class="action-btns">
-        <button class="action-btn" onclick="copyResult()">📋 Copy</button>
-        <button class="action-btn" onclick="showLoveCard()">📸 Card banao</button>
-        <button class="action-btn" onclick="generateLove()">🔄 Dobara</button>
-      </div>
+    <p id="r-text"></p>
+    <div class="action-btns">
+      <button class="action-btn" onclick="copyResult()">📋 Copy</button>
+      <button class="action-btn" onclick="showLoveCard()">📸 Card banao</button>
+      <button class="action-btn" onclick="generateLove()">🔄 Dobara</button>
     </div>
   </div>
-
-  <!-- VIP SHARE CARD -->
-  <div id="love-card">
-    <div class="card-inner">
-      <div class="lc-header">
-        <div class="lc-badge">💘 LOVE FUTURE</div>
-        <div class="lc-logo">AI LOVE TELLER</div>
-      </div>
-      <div class="lc-hearts">💕💖💕</div>
-      <div class="lc-names" id="lc-names"></div>
-      <div class="lc-score" id="lc-score"></div>
-      <div class="lc-score-label">LOVE MATCH SCORE</div>
-      <div class="lc-mini-meter"><div class="lc-mini-fill" id="lc-meter"></div></div>
-      <div class="lc-divider"></div>
-      <div class="lc-text" id="lc-text"></div>
-      <div class="lc-footer">
-        <span>✨ AI Love Future</span>
-        <span id="lc-date"></span>
-      </div>
-    </div>
-    <button class="download-btn" onclick="downloadCard()">⬇️ Card Download karo</button>
-  </div>
-
-  
-
 </div>
 
+<div id="love-card">
+  <div class="card-inner">
+    <div class="lc-header"><div class="lc-badge">💘 LOVE FUTURE</div><div class="lc-logo">AI LOVE TELLER</div></div>
+    <div class="lc-hearts">💕💖💕</div>
+    <div class="lc-names" id="lc-names"></div>
+    <div class="lc-score" id="lc-score"></div>
+    <div class="lc-score-label">LOVE MATCH SCORE</div>
+    <div class="lc-mini-meter"><div class="lc-mini-fill" id="lc-meter"></div></div>
+    <div class="lc-divider"></div>
+    <div class="lc-text" id="lc-text"></div>
+    <div class="lc-footer"><span>✨ AI Love Future</span><span id="lc-date"></span></div>
+  </div>
+  <button class="download-btn" onclick="downloadCard()">⬇️ Card Download karo</button>
+</div>
+
+<div class="ad-banner" id="ad-bottom"></div>
+
+</div>
 <script>
-const API_KEY = 'AIzaSyD1At9MDlMCQvRtu9rgLNVtZi4KQH3nAz8
-
-';
-
-// Floating hearts background
-const hearts = ['💕','💖','💗','💓','💞','💘','✨','🌹','💫','🥰','❤️','💝'];
-const bg = document.getElementById('floatBg');
+// Floating hearts
+const hearts=['💕','💖','💗','💓','💞','💘','✨','🌹','💫','🥰','❤️','💝'];
+const bg=document.getElementById('floatBg');
 for(let i=0;i<30;i++){
   const el=document.createElement('div');
   el.className='float-item';
@@ -196,28 +152,33 @@ for(let i=0;i<30;i++){
   bg.appendChild(el);
 }
 
-let currentLove='', currentN1='', currentN2='', currentPct=0;
+let currentLove='',currentN1='',currentN2='',currentPct=0;
 
-const zodiacTraits={
-  aries:'bold, passionate, energetic',taurus:'loyal, sensual, patient',
-  gemini:'charming, witty, adaptable',cancer:'emotional, caring, intuitive',
-  leo:'passionate, dramatic, generous',virgo:'thoughtful, devoted, analytical',
-  libra:'romantic, balanced, charming',scorpio:'intense, magnetic, mysterious',
-  sagittarius:'adventurous, free-spirited, optimistic',capricorn:'ambitious, committed, reliable',
-  aquarius:'unique, independent, visionary',pisces:'dreamy, romantic, empathetic'
+const predictions = [
+  ["{n1} aur {n2} ka rishta ek aisi kahani hai jo sirf khaas logon ko milti hai! 💫 {n1} ke dil mein jo jazbaat hain, woh {n2} ko zaroor mehsoos hote hain. Stars keh rahe hain ke is hafte kuch aisa hoga jo tumhara rishta hamesha ke liye badal dega! 💘 Himmat rakho aur dil ki baat kaho — kismat tumhare saath hai! ✨",
+   "{n1} aur {n2} ke beech ek aisi kashish hai jo alfaazon mein bayan nahi hoti! 🌹 Tumhara zodiac keh raha hai ke yeh rishta bahut khaas hai. Jald hi {n2} ko {n1} ki ahmiyat samajh aayegi aur kuch naya shuru hoga! 💕 Dil na haaro — mohabbat raasta zaroor dhundh leti hai! 🥰",
+   "Aasman ke sitare {n1} aur {n2} ke liye kuch bada likh rahe hain! ✨ Is rishte mein ek aisi gehrayi hai jo waqt ke saath aur gehri hoti jayegi. {n1} ki mohabbat sach hai aur {n2} ka dil bhi kuch aisa hi feel karta hai! 💖 Bas thoda sabr karo — khushiyan door nahi! 🔮",
+   "{n1} aur {n2} — yeh do naam aik hi dil ki dhadkan hain! 💓 Tumhara rishta un logon jaisa hai jin ke baare mein kahaniyan likhi jaati hain. Stars ne faisla kar liya hai — yeh rishta aabaad hoga! 🌟 Apne jazbaat chhupaao mat, waqt aa gaya hai dil ki baat kehne ka! 💘",
+   "Kuch rishtay kismat mein pehle se likhe hote hain — {n1} aur {n2} ka rishta kuch aisa hi hai! 🔮 Tumhare beech jo chemistry hai woh bohot kam logon ko milti hai. {n2} ke dil mein {n1} ke liye jo hai woh ab chhupaaye nahi chhupega! 💞 Tayyar raho — ek khoobsurat safar shuru hone wala hai! 🌹",
+   "{n1} ka dil jo baat keh raha hai woh bilkul sach hai! 💕 {n2} bhi tum se utna hi connected feel karta/karti hai jitna tum. Tarot cards keh rahe hain ke is mahine kuch aisa hoga jo tumhari zindagi badal dega! ✨ Yeh mohabbat sachchi hai — ise hone do! 🥰",
+   "Haath ki lakeerain keh rahi hain ke {n1} aur {n2} ka milan taqdeer mein likha tha! 🌟 Tumhara rishta ek rare gem jaisa hai — qeemti aur benzahoor. {n2} ke sapnon mein bhi {n1} aata/aati hai — yaqeen rakho! 💘 Bas ek qadam aur — khushiyan tumhara intezaar kar rahi hain! 💖",
+   "Aaj ke din ke sitare {n1} aur {n2} ke liye bahut shubh hain! 💫 Is rishte mein itni taqat hai ke koi bhi rukawat ise nahi rok sakti. {n1} ki wafadari aur {n2} ki mohabbat — yeh combo duniya mein sabse powerful hai! ❤️ Jaldi hi kuch aisa hoga jo dono ko ek kar dega! 🔮",
+   "{n1} aur {n2} — inke beech ki kahani abhi shuru hui hai! 💝 Sapnon ki duniya keh rahi hai ke yeh rishta ek aisi manzil ki taraf ja raha hai jahan sirf khushiyan hain. {n2} {n1} ke baare mein bohot sochta/sochti hai — trust karo kismat ko! 🌹 Mohabbat ka yeh safar bahut khoobsurat hoga! 💕",
+   "Rooh ki gehraiyaan keh rahi hain ke {n1} aur {n2} ek doosre ke liye bane hain! ✨ Is rishte mein ek aisi energy hai jo dono ko aur qareeb laati jayegi. Waqt ne faisla kar liya hai — sirf tum dono ko haan kehna hai! 💘 Yeh mohabbat zindagi bhar yaad rahegi! 🥰"
+];
+
+const scoreRanges = {
+  crush: [72, 95],
+  dating: [80, 99],
+  friends: [65, 88],
+  complicated: [68, 91]
 };
 
-const statusMap={
-  crush:'they have a crush on each other but have not confessed yet',
-  dating:'they are currently in a relationship',
-  friends:'they are just friends right now',
-  complicated:'their relationship status is complicated'
-};
+function getRandom(min, max){ return Math.floor(Math.random()*(max-min+1))+min; }
 
-async function generateLove(){
+function generateLove(){
   const n1=document.getElementById('name1').value.trim();
   const n2=document.getElementById('name2').value.trim();
-  const zodiac=document.getElementById('zodiac').value;
   const status=document.getElementById('status').value;
   if(!n1){alert('Apna naam likho!');return;}
   if(!n2){alert('Crush ka naam bhi likho!');return;}
@@ -229,71 +190,31 @@ async function generateLove(){
   document.getElementById('love-card').style.display='none';
   document.getElementById('loading').style.display='block';
 
-  const randomSeed = Math.floor(Math.random()*10000);
-  const angles = ['stars aur planets ki chaal','haath ki lakeerain','tarot cards','sapnon ki duniya','rooh ki gehraiyaan','kismat ka likha','dil ki dhadkan','aankhin ki chamak'];
-  const angle = angles[Math.floor(Math.random()*angles.length)];
-  const tones = ['dramatic aur filmy','romantic aur shayarana','mysterious aur deep','funny aur cute','emotional aur dil ko chhu lene wala'];
-  const tone = tones[Math.floor(Math.random()*tones.length)];
+  setTimeout(()=>{
+    // Pick random unique prediction
+    const pred = predictions[Math.floor(Math.random()*predictions.length)];
+    const text = pred.replace(/{n1}/g, n1).replace(/{n2}/g, n2);
 
-  const prompt=`You are a mystical AI love fortune teller. Session ID: ${randomSeed} — generate a COMPLETELY UNIQUE and DIFFERENT prediction every single time, never repeat same words.
-
-Analyze love compatibility between ${n1} and ${n2}.
-Situation: ${statusMap[status]}
-${n1}'s zodiac: ${zodiac} — traits: ${zodiacTraits[zodiac]}
-Reading angle: ${angle}
-Tone: ${tone}
-
-Rules:
-- First line MUST be exactly "SCORE:XX" (random number 55-99, vary it each time)
-- Then write 4-5 sentences, UNIQUE every time, never same as before
-- Use different romantic emojis each time
-- If names sound Pakistani/Indian, write in Roman Urdu, otherwise English
-- Be creative, mystical, and exciting — surprise the user every time!
-- Mention specific details about ${n1} and ${n2} by name
-- Each reading must feel completely fresh and different`;
-
-  try {
-    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${API_KEY}`,{
-      method:'POST',
-      headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({
-        contents:[{parts:[{text:prompt}]}],
-        generationConfig:{maxOutputTokens:300,temperature:1.2}
-      })
-    });
-    const data=await res.json();
-    if(data.error) throw new Error(data.error.message);
-
-    const raw=data.candidates[0].content.parts[0].text.trim();
-    const scoreMatch=raw.match(/SCORE:(\d+)/);
-    const pct=scoreMatch?parseInt(scoreMatch[1]):Math.floor(65+Math.random()*30);
-    const text=raw.replace(/SCORE:\d+\n?/,'').trim();
+    // Random score based on status
+    const range = scoreRanges[status];
+    const pct = getRandom(range[0], range[1]);
 
     currentLove=text; currentN1=n1; currentN2=n2; currentPct=pct;
-    showResult(n1,n2,pct,text);
 
-  } catch(e){
+    const emoji=pct>85?'😍💘💕':pct>70?'🥰❤️✨':'💕🌸😊';
+    document.getElementById('r-emoji').textContent=emoji;
+    document.getElementById('r-score').textContent=pct+'% 💕';
+    setTimeout(()=>{document.getElementById('r-meter').style.width=pct+'%';},100);
+    document.getElementById('r-text').textContent='🔮 '+n1+' & '+n2+' ka Love Future:\n\n'+text+'\n\n— AI Love Teller ✨';
+    document.getElementById('result').style.display='block';
+
     document.getElementById('loading').style.display='none';
     btn.disabled=false;
     btn.textContent='💘 Mera Love Future Batao!';
-    alert('Error: ' + e.message);
-    return;
-  }
 
-  document.getElementById('loading').style.display='none';
-  btn.disabled=false;
-  btn.textContent='💘 Mera Love Future Batao!';
-}
-
-function showResult(n1,n2,pct,text){
-  const emoji=pct>85?'😍💘💕':pct>70?'🥰❤️✨':'💕🌸😊';
-  document.getElementById('r-emoji').textContent=emoji;
-  document.getElementById('r-score').textContent=pct+'% 💕';
-  setTimeout(()=>{ document.getElementById('r-meter').style.width=pct+'%'; },100);
-  document.getElementById('r-text').textContent='🔮 '+n1+' & '+n2+' ka Love Future:\n\n'+text+'\n\n— AI Love Teller ✨';
-  document.getElementById('result').style.display='block';
-  showHearts();
-  document.getElementById('result').scrollIntoView({behavior:'smooth',block:'nearest'});
+    showHearts();
+    document.getElementById('result').scrollIntoView({behavior:'smooth',block:'nearest'});
+  }, 2000);
 }
 
 function showHearts(){
@@ -321,7 +242,7 @@ function showLoveCard(){
   document.getElementById('lc-text').textContent=currentLove;
   document.getElementById('lc-date').textContent=new Date().toLocaleDateString('en-PK');
   document.getElementById('love-card').style.display='block';
-  setTimeout(()=>{ document.getElementById('lc-meter').style.width=currentPct+'%'; },100);
+  setTimeout(()=>{document.getElementById('lc-meter').style.width=currentPct+'%';},100);
   document.getElementById('love-card').scrollIntoView({behavior:'smooth',block:'nearest'});
 }
 
